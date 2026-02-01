@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Apply diary font globally */
+body {
+  font-family: "Dancing Script", cursive;
+}
